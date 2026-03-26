@@ -1,0 +1,93 @@
+/* BillsTable.css */
+
+/* Page wrapper */
+.workorder-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+  padding: 2rem 1.5rem;
+}
+
+/* Header styling */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 2px 20px rgba(0, 86, 179, 0.08);
+}
+
+.dashboard-header h2 {
+  color: #0056b3;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Table container */
+.table-container {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0, 86, 179, 0.1);
+  overflow-x: auto;
+  padding: 1rem;
+}
+
+/* Table style */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead {
+  background: #f8faff;
+  color: #0056b3;
+}
+
+.table thead th {
+  padding: 1rem;
+  font-size: 0.85rem;
+  text-align: left;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e6f0ff;
+}
+
+.table tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid #e6f0ff;
+  color: #333;
+}
+
+/* Alternate row colors */
+.table tbody tr:nth-child(even) {
+  background-color: #f9fbff;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+  background-color: #eef6ff;
+}
+
+/* State messages */
+.loading-state,
+.empty-state {
+  padding: 2rem;
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Conditional coloring for week status */
+.danger_week {
+  color: red !important;
+  font-size: large;
+  font-weight: bolder;
+}
+
+.success_week {
+  color: green !important;
+  font-size: large;
+  font-weight: bolder;
+}

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        .center { text-align: center; font-size: 14px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 25px; }
+        th, td { border: 1px solid #222; font-size:11px; padding: 3px 6px; text-align: center; }
+        th { background: #E5E5E5; }
+        .footer { margin-top: 22px; font-size: 11px; }
+        .sign { margin-top: 70px; float:right; text-align:right; font-size: 12px;}
+    </style>
+</head>
+<body>
+    <div class="center">
+        <div><strong>Government of India</strong></div>
+        <div>Ministry of Defence</div>
+        <div>Department of Defence Production</div>
+        <div>DPIT Division</div>
+    </div>
+    <br>
+    <div><strong>Project Name:</strong> <%= ProjectName %></div>
+    <div><strong>WO Number:</strong> <%= workOrderNo %></div>
+    <div><strong>Subject:</strong> Monthly Progress Report For the Month of <%= Month %></div>
+    <br>
+    <table>
+        <tr>
+            <th>S.No.</th>
+            <th>Employee Name</th>
+            <th>Description</th>
+            <th>Place Of Posting</th>
+            <th>Period From</th>
+            <th>Period To</th>
+            <th>Leaves Taken (if any)</th>
+            <th>Remark</th>
+        </tr>
+        <% mprData.forEach(function(row, idx) { %>
+            <tr>
+                <td><%= idx+1 %></td>
+                <td><%= row.name %></td>
+                <td><%= row.Description %></td>
+                <td><%= row.PlaceOfPosting ? row.PlaceOfPosting : "" %></td>
+                <td><%= row.periodFrom %></td>
+                <td><%= row.periodTo %></td>
+                <td><%= row.leave %></td>
+                <td><%= row.Remark ? row.Remark : "" %></td>
+            </tr>
+        <% }); %>
+    </table>
+    <div class="footer">
+        Performance of the above mentioned candidates has been found suitable.<br>
+        *Excluding 1 leave allowed per month as per NICS terms and conditions.
+    </div>
+    <div class="sign">
+        <b><%= ManagerName %></b><br>(Authorized Signatory with Sign, Stamp & Signature date)
+    </div>
+</body>
+</html>

@@ -1,0 +1,31 @@
+.employee-table-container {
+  overflow-x: auto !important;
+  width: 100%;
+  padding-bottom: 1rem;
+}
+
+.employee-table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-table th,
+.employee-table td {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px; /* Adjust column width as needed */
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #dee2e6;
+}
+
+.employee-table th {
+  background-color: #343a40;
+  color: #fff;
+}
+
+.employee-table td button {
+  min-width: 60px;
+}

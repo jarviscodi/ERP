@@ -1,0 +1,225 @@
+
+.dashboard-root {
+  min-height: 100vh;
+  background: linear-gradient(90deg, #e6f3fa 0%, #f6fcff 100%);
+}
+
+.sidebar {
+  width: 260px;
+  /* background: linear-gradient(180deg, #d1e9f6 0%, #bee7e6 100%) */
+  min-height: 100vh;
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+      
+}
+
+.sidebar-logo {
+  
+  
+  display: flex;
+ 
+}
+.gov-logo {
+  border-radius: 6px;
+  background: #fff;
+}
+
+.sidebar-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #145083;
+}
+.sidebar-sub {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #666;
+}
+.dashboardButtons{
+
+}
+.sidebar-tab {
+  background: none;
+  border: none;
+  color: #125d79;
+  font-size: 1.07rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 7px;
+  width: 100%;
+  text-align: left;
+  transition: background 0.17s, color 0.17s;
+  cursor: pointer;
+}
+.sidebar-tab.active,
+.sidebar-tab:hover {
+  background: #80d0e0;
+  color: #024669;
+  font-weight: 600;
+}
+
+.main-content {
+  background: #fff;
+  min-height: 100vh;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+ /* background: linear-gradient(to right, #0bffb9, #005cfeb3); */
+    border-bottom: 1px solid #c2e3f9;
+    position: sticky;
+    width: 100%;
+    z-index: 1;
+    top: 0;
+    /* height: 18%; */
+    left: 0;
+    width: 100%;    
+    height: 112px !important;
+}
+
+.dashboard-btn {
+  font-size: 1.25rem;
+  height: 90px;
+  border-radius: 0.6rem;
+  box-shadow: 0 2px 10px 0 rgba(50,100,180,0.07);
+  transition: transform 0.17s, box-shadow 0.17s;
+}
+.dashboard-btn:active,
+.dashboard-btn:focus {
+  transform: scale(0.98);
+}
+
+.dashboard-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.tab-content-area {
+  padding: 40px 0;
+}
+
+.main-content .mb-4.d-flex {
+  margin-bottom: 1.5rem !important;
+}
+
+/* Responsive styles */
+@media (max-width: 991px) {
+  .sidebar {
+    width: 180px;
+    min-width: 135px;
+  }
+  .main-header h2 {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dashboard-root {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    min-width: unset;
+    flex-direction: row;
+    min-height: unset;
+    height: auto;
+    overflow-x: auto;
+    border-bottom: 1px solid #c2e3f9;
+    border-right: none;
+    background: linear-gradient(90deg, #d1e9f6 0%, #bee7e6 100%);
+  }
+  .sidebar-logo {
+    display: none;
+  }
+  .sidebar-tab {
+    font-size: 0.92rem;
+    padding: 0.6rem 0.7rem;
+    border-radius: 0;
+    border-bottom: 3px solid transparent;
+    border-right: none;
+    text-align: center;
+    justify-content: center;
+    min-width: 90px;
+  }
+  .sidebar-tab.active,
+  .sidebar-tab:hover {
+    background: #e6f3fa;
+    color: #024669;
+    border-bottom: 3px solid #187bcd;
+  }
+  /* Dashboard Card Enhancements */
+.dashboard-card {
+  height: 120px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+.dashboard-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  opacity: 0.95;
+}
+
+.dashboard-card h5 {
+  font-weight: 600;
+}
+
+/* Sidebar Group Headings */
+.sidebar .nav-item.mt-2 {
+  padding-left: 0.75rem;
+}
+
+  .main-content {
+    min-height: calc(100vh - 50px);
+  }
+}
+.sidebar {
+  width: 250px;
+  transition: all 0.3s ease-in-out;
+  background: #f8f9fa;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.sidebar.closed {
+  width: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.sidebar.open {
+  width: 250px;
+  /* background: linear-gradient(to right, #0bffb9, #005cfeb3); */
+
+background:#00000012;
+
+}
+
+@media (max-width: 576px) {
+  .main-header .d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+  .main-header h2 {
+    margin-top: 0.7rem;
+    font-size: 1.1rem;
+  }
+  .main-content .row.g-4 {
+    --bs-gutter-x: 1rem;
+    --bs-gutter-y: 1rem;
+  }
+}
+.p-4{
+  width: 1251px;
+}
+/* Small tweak for better tab spacing on desktop */
+@media (min-width: 769px) {
+  .sidebar .nav-item + .nav-item {
+    margin-top: 2px;
+  }
+}

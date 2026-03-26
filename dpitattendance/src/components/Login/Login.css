@@ -1,0 +1,189 @@
+.login-container {
+      min-height: 89vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e0e7ff 0%, #fff 100%);
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+}
+
+.login-container .avatar {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 24px auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #87ceeb 0%, #e5eefe 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 8px 24px rgba(30,99,209,0.12);
+  position: relative;
+  overflow: visible;
+}
+.login-container .avatar::after {
+  content: "";
+  display: block;
+  width: 44px;
+  height: 44px;
+  background: url('https://cdn-icons-png.flaticon.com/512/847/847969.png') center center/cover no-repeat;
+  position: absolute;
+  left: 23px;
+  top: 23px;
+  opacity: 0.85;
+}
+
+.login-container form {
+  background: rgba(255,255,255,0.7);
+  border-radius: 18px;
+  box-shadow: 0px 4px 32px rgba(100,100,200,0.12), 0px 0px 0px 1px #f0f6ff;
+  padding: 2.5rem 2.5rem 0rem 2.5rem;
+  min-width: 340px;
+  max-width: 340px;
+  backdrop-filter: blur(8px);
+  border: 1px solid #e0e7ff;
+}
+
+.login-container h2 {
+  font-weight: bold;
+  font-size: 2.2rem;
+  color: #187bcd;
+  margin-bottom: 1.7rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input[type='email'], 
+.input-group input[type='password'] {
+  width: 100%;
+  padding: 12px 20px;
+  border: 1px solid #d1e3fc;
+  border-radius: 9px;
+  background: #f3f7fd;
+  font-size: 1rem;
+  color: #333;
+  transition: box-shadow 0.2s, border-color 0.2s;
+  box-shadow: 0 2px 8px rgba(187, 215, 246, 0.06);
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #187bcd;
+  box-shadow: 0 1px 4px rgba(24,123,205,0.11);
+}
+
+.remember-me {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.7rem;
+  font-size: 0.97rem;
+}
+
+.remember-me a {
+  color: #187bcd;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.remember-me a:hover {
+  color: #125e93;
+  text-decoration: underline;
+}
+
+button[type='submit'] {
+  width: 100%;
+  padding: 0.8em 1.2em;
+  font-size: 1.1rem;
+  background: linear-gradient(90deg,#4ad3e6 0%, #187bcd 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(24,123,205,0.08);
+  cursor: pointer;
+  margin-bottom: 1.1rem;
+  transition: background 0.18s, box-shadow 0.14s;
+}
+
+button[type='submit']:hover {
+  background: linear-gradient(90deg, #2e92cd 0%, #4ad3e6 100%);
+  box-shadow: 0 4px 18px rgba(18, 98, 155, 0.13);
+}
+
+form p {
+  text-align: center;
+  font-size: 1rem;
+  color: #3874a6;
+}
+
+form p a {
+  color: #00bcd4;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+form p a:hover {
+  text-decoration: underline;
+  color: #187bcd;
+}
+
+/* Responsiveness */
+@media (max-width: 480px) {
+  .login-container form {
+    min-width: 98vw;
+    max-width: 99vw;
+    padding: 2rem 0.8rem 1rem 0.8rem;
+  }
+  .login-container .avatar {
+    margin-bottom: 16px;
+  }
+}
+.Avatar {
+      margin-left: 27px;
+}
+
+.Avatar img {
+
+  height: 100px;
+  object-fit: cover; /* makes logo fit nicely */
+  margin-top: 12px;
+}
+/* Header */
+.login-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, text center */
+  background-color: #f8f9fa;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 77px;
+}
+.login-header h1{
+  font-style: oblique;
+    color: #187BCD;
+}
+
+.login-header .header-left {
+  flex: 1; /* push center to actually center */
+}
+
+.login-header .header-center {
+  flex: 2;
+
+}
+
+.header-logo {
+      height: 73px;
+  width: auto;
+}
+

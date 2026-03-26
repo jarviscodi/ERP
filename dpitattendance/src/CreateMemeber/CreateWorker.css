@@ -1,0 +1,143 @@
+.create-user-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(125deg, #e0ecff 0%, #fcfeff 100%);
+}
+
+.create-user-container h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #137ee2;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.create-user-container form {
+  background: rgba(255,255,255,0.92);
+  border-radius: 14px;
+  box-shadow: 0 4px 32px rgba(60,130,200,0.15), 0 0 0 1px #cfe3fc;
+  padding: 2.2rem 2.5rem 1.5rem 2.5rem;
+  min-width: 340px;
+  max-width: 370px;
+  width: 100%;
+  margin-bottom: 2rem;
+  position: relative;
+  border: 1px solid #e6f1ff;
+  backdrop-filter: blur(6px);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #145083;
+}
+
+.form-check-label {
+  font-size: 1rem;
+  color: #137ee2;
+}
+
+.form-check {
+  margin-right: 1rem;
+}
+
+input.form-control, select.form-select {
+  background: #f3f7fd;
+  border: 1px solid #d1e3fc;
+  border-radius: 9px;
+  font-size: 1rem;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(187, 215, 246, 0.05);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input.form-control:focus,
+select.form-select:focus {
+  border-color: #137ee2;
+  box-shadow: 0 0 4px #a3d0ff4c;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #41b7e6 0%, #137ee2 100%);
+  border: none;
+  font-weight: 600;
+  font-size: 1.15rem;
+  letter-spacing: 1px;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px 0 rgba(60,140,210,0.11);
+  margin-top: 1.2rem;
+  transition: background 0.18s;
+}
+
+.btn-primary:active, .btn-primary:focus, .btn-primary:hover {
+  background: linear-gradient(90deg, #137ee2 0%, #41b7e6 100%);
+  box-shadow: 0 4px 20px rgba(16, 82, 170, 0.13);
+}
+
+.btn-link {
+  color: #0a66bd;
+  font-size: 1rem;
+  font-weight: 500;
+  padding-left: 0.3rem;
+}
+
+.btn-link:hover {
+  color: #0a4c7f;
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #e53951;
+  background: #fff1f2;
+  border-left: 4px solid #e53951;
+  padding: 0.6em 1em;
+  margin: 1.1em 0 0 0;
+  border-radius: 7px;
+  font-size: 1rem;
+  text-align: left;
+  animation: shake 0.2s;
+}
+@keyframes shake {
+  25% { transform: translateX(-2px);}
+  75% { transform: translateX(4px);}
+  100% { transform: translateX(0);}
+}
+
+/* Decorative icon/graphic above form (optional) */
+.create-user-container::before {
+  content: '';
+  display: block;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: linear-gradient(120deg,#41b7e6 60%,#f3f7fd 100%);
+  background-image: url('https://cdn-icons-png.flaticon.com/512/3135/3135715.png');
+  background-size: 48px 48px;
+  background-repeat: no-repeat;
+  background-position: center 16px;
+  margin: 0 auto 16px auto;
+  margin-top: 3vw;
+  box-shadow: 0px 8px 24px rgba(30,99,209,0.08);
+  opacity: 0.98;
+}
+
+@media (max-width: 480px) {
+  .create-user-container form {
+    min-width: 94vw;
+    max-width: 98vw;
+    padding: 1.3rem 0.8rem 1rem 0.8rem;
+  }
+  .create-user-container::before {
+    margin-top: 8vw;
+  }
+  .btn-primary { font-size: 1rem; }
+}
+
+/* For side-by-side years/months fields */
+.row > .col-sm-6 {
+  padding-right: 10px;
+  padding-left: 10px;
+}

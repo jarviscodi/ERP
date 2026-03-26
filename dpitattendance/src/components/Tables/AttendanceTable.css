@@ -1,0 +1,155 @@
+.holiday-dashboard {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f6f9ff 0%, #ffffff 100%);
+  padding: 2rem 1.5rem;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 2px 20px rgba(0, 86, 179, 0.08);
+}
+
+.dashboard-header h3 {
+  color: #0056b3;
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.add-holiday-btn {
+  background: linear-gradient(90deg, #0056b3 0%, #0085ff 100%);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-holiday-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 86, 179, 0.25);
+}
+
+.add-form {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0 2rem 0;
+  padding: 1rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+.add-form input {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.add-form button {
+  padding: 0.6rem 1.4rem;
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.add-form button:hover {
+  background-color: #00449a;
+}
+
+.table-container {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0, 86, 179, 0.1);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table thead {
+  background: #f8faff;
+  color: #0056b3;
+}
+
+.table thead th {
+  padding: 1rem;
+  font-size: 0.85rem;
+  text-align: left;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e6f0ff;
+}
+
+.table tbody td {
+  padding: 1rem;
+  border-bottom: 1px solid #e6f0ff;
+  color: #333;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-edit {
+  background-color: #e6f0ff;
+  color: #0056b3;
+  border: 1px solid #cde1ff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-edit:hover {
+  background-color: #0056b3;
+  color: white;
+}
+
+.btn-delete {
+  background-color: #fff5f5;
+  color: #dc3545;
+  border: 1px solid #ffd5d5;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+.loading-state,
+.empty-state {
+  padding: 2rem;
+  text-align: center;
+  color: #666;
+  font-size: 1rem;
+}
+
+
+.danger_week{
+  color: red !important;
+    font-size: large;
+   font-weight: bolder;
+}
+.success_week{
+   color: green !important;
+   font-size: large;
+   font-weight: bolder;
+}
